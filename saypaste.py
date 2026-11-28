@@ -41,11 +41,20 @@ MAX_RECORD_SEC = 60          # страховка от непрерывного 
 # Подсказка нужна только для латинских терминов: без неё small пишет "инжинкс" и
 # "игрушу" вместо nginx/migration (тест 28.11). Держим коротко — длинный список
 # навязывает свои слова. Добавлять только реально частые термины, по одному.
-INITIAL_PROMPT = (
-    "создай migration для таблицы users, "
-    "настрой nginx и php-fpm, "
-    "логи в папке .local"
-)
+INITIAL_PROMPTS = {
+    "ru": (
+        "создай migration для таблицы users, "
+        "настрой nginx и php-fpm, "
+        "логи в папке .local"
+    ),
+    "en": (
+        "create a migration for the users table, "
+        "configure nginx and php-fpm, "
+        "logs in the .local folder"
+    ),
+}
+# auto: язык неизвестен, промпт на одном языке сбивает автоопределение
+INITIAL_PROMPT = INITIAL_PROMPTS.get(LANGUAGE)
 
 def notify(title, body=""):
     subprocess.run(["notify-send", "-t", "2500", "-a", "saypaste", title, body],
