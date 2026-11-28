@@ -1,0 +1,11 @@
+{
+  "device": null,
+  "model": "small",
+  "language": "ru",
+  "silence_duration": 1.5,
+  "min_level": 0.0,
+  "sound": "/usr/share/sounds/freedesktop/stereo/bell.oga",
+  "log_text": false,
+  "replacements": {},
+  "ui_language": "ru"
+}

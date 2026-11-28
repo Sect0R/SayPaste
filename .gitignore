@@ -1,0 +1,8 @@
+# личные файлы - не часть репозитория
+config.json
+backups/
+saypaste.log
+# python
+__pycache__/
+*.pyc
+.venv/
