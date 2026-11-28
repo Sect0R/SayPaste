@@ -16,7 +16,7 @@ terms, and vice versa) work out of the box.
 
 Tested on Ubuntu 22.04, GNOME, X11, Russian and English speech.
 
-![Configurator](docs/screenshot.png)
+![Configurator](docs/screenshot-en.png)
 
 ## Contents
 
